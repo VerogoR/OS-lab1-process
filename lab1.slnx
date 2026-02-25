@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Creator/Creator.vcxproj" Id="450c7c62-ce95-438b-9022-98cac4f5853f" />
+  <Project Path="Project1/Project1.vcxproj" Id="2e3c4a55-2fce-45c5-9a96-c9731feab76f" />
+  <Project Path="Reporter/Reporter.vcxproj" Id="33926a2d-bb40-4275-8bfb-456a4cb89543" />
+</Solution>
